@@ -32,22 +32,22 @@ LaunchDate _(дата)_, ClosingDate _(время)_.
 
 <img width="544" height="50" alt="изображение" src="https://github.com/user-attachments/assets/20c90cbc-f1a4-47e2-922a-fae79a990ae4" />
 
-*id заполняется автоматически
+*id **заполняется автоматически**
 
-*UserName тип данных строка(string)
+*UserName тип данных строка(**string**)
 
-*Connect тип данных строка(string)
+*Connect тип данных строка(**string**)
 
-*DateTime тип данных дата и время (DataTime) заполнение в виде ("2023-10-25 14:33:03")
+*DateTime тип данных дата и время (**DataTime**) заполнение в виде ("2023-10-25 14:33:03")
 
 ## Табличка TrackerData
 
 <img width="442" height="53" alt="изображение" src="https://github.com/user-attachments/assets/014e9a6b-cfdd-42fd-9d94-856bae7cce99" />
 
-*NameApplication тип данных строка (string)
+*NameApplication тип данных строка (**string**)
 
-*TimeUse тип данных число (int)
+*TimeUse тип данных число (**int**)
 
-*LaunchDate тип данных дата и время (DataTime) заполнение в виде ("2023-10-25 14:33:03")
+*LaunchDate тип данных дата и время (**DataTime**) заполнение в виде ("2023-10-25 14:33:03")
 
-*ClosingDate тип данных дата и время (DataTime) заполнение в виде ("2023-10-25 14:33:03")
+*ClosingDate тип данных дата и время (**DataTime**) заполнение в виде ("2023-10-25 14:33:03")
