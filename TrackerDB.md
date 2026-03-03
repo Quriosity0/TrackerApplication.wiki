@@ -16,7 +16,7 @@
 
 * `CreateTables()` Нужен для создания таблиц в базе данных _(Users,TrackerData)_
 
-*`ClearAllData()` Нужен для полной очистки данных в БД
+* `ClearAllData()` Нужен для полной очистки данных в БД
 
 * `FillingUser(string UserName, string Connect, DateTime datetime)` Передаёт данные
 в таблицу User _(Имя пользователя,Подключился или отключился,Дата и время)_
