@@ -28,6 +28,8 @@ LaunchDate _(дата)_, ClosingDate _(время)_.
 
 * `DateTime dt = DateTime.Parse("2023-10-25 14:33:03");`
 
+## Табличка Users
+
 <img width="544" height="50" alt="изображение" src="https://github.com/user-attachments/assets/20c90cbc-f1a4-47e2-922a-fae79a990ae4" />
 
 *id заполняется автоматически
@@ -37,6 +39,8 @@ LaunchDate _(дата)_, ClosingDate _(время)_.
 *Connect тип данных строка(string)
 
 *DateTime тип данных дата и время (DataTime) заполнение в виде ("2023-10-25 14:33:03")
+
+## Табличка TrackerData
 
 <img width="442" height="53" alt="изображение" src="https://github.com/user-attachments/assets/014e9a6b-cfdd-42fd-9d94-856bae7cce99" />
 
