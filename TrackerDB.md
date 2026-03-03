@@ -33,9 +33,9 @@
 
 * id **заполняется автоматически**
 
-* UserName тип данных строка(**string 90 сми.**)
+* UserName тип данных строка(**string 90 сим.**)
 
-* Connect тип данных строка(**string 90 сми.**)
+* Connect тип данных строка(**string 90 сим.**)
 
 * DateTime тип данных дата и время (**DataTime**) заполнение в виде ("2023-10-25 14:33:03")
 
@@ -43,7 +43,7 @@
 
 <img width="442" height="53" alt="изображение" src="https://github.com/user-attachments/assets/014e9a6b-cfdd-42fd-9d94-856bae7cce99" />
 
-* NameApplication тип данных строка (**string 90 сми.**)
+* NameApplication тип данных строка (**string 90 сим.**)
 
 * TimeUse тип данных число (**int**)
 
