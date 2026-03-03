@@ -6,7 +6,7 @@
 
 * `CreateTables()`
 
-*`ClearAllData()`
+* `ClearAllData()`
 
 * `FillingUser(string UserName, string Connect, DateTime datetime)`
 
