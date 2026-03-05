@@ -41,7 +41,7 @@
 
 ## Табличка TrackerData
 
-<img width="442" height="53" alt="изображение" src="https://github.com/user-attachments/assets/014e9a6b-cfdd-42fd-9d94-856bae7cce99" />
+<img width="544" height="50" alt="изображение" src="https://github.com/user-attachments/assets/f608cb22-6957-4093-abc8-73bbd493d4d2" />
 
 * NameApplication тип данных строка (**string 90 сим.**)
 
