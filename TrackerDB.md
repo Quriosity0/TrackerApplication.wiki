@@ -29,7 +29,7 @@
 
 ## Табличка Users
 
-<img width="544" height="50" alt="изображение" src="https://github.com/user-attachments/assets/20c90cbc-f1a4-47e2-922a-fae79a990ae4" />
+<img width="504" height="45" alt="изображение" src="https://github.com/user-attachments/assets/bc894932-b691-4185-bc15-54321b6ba6af" />
 
 * id **заполняется автоматически**
 
