@@ -41,7 +41,21 @@
 
 * `GetDataUsers()` возращяет данные из таблички Userы по Id пользователя
 
-* `GetTrackerData()` возращяет данные из таблички TrackerData по Id пользователя 
+* `GetTrackerData()` возращяет данные из таблички TrackerData по Id пользователя
+
+### Код-затычка (можно использовать как шаблон)
+
+`int i = 0;`
+
+`foreach(string valu in DataUser)`
+
+`{`
+  
+ `Console.WriteLine(DataUser[i]);`
+                
+ `i++;`
+            
+`}`
 
 * `ClearAllData()` Нужен для очистки всей базы данных **(На данный момент сломан)**
 
