@@ -45,17 +45,7 @@
 
 ### Код-затычка (можно использовать как шаблон)
 
-`int i = 0;`
-
-`foreach(string valu in DataUser)`
-
-`{`
-  
- `Console.WriteLine(DataUser[i]);`
-                
- `i++;`
-            
-`}`
+<img width="409" height="321" alt="изображение" src="https://github.com/user-attachments/assets/a4516f61-62d0-47a5-a6a1-8adc98eb7279" />
 
 * `ClearAllData()` Нужен для очистки всей базы данных **(На данный момент сломан)**
 
