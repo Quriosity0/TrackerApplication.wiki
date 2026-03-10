@@ -1,6 +1,6 @@
 # Class RegistrationAndLogin
 
-## методы
+## Методы
 
 * RegistrName(string Login)
 
