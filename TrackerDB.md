@@ -51,7 +51,7 @@
 
 * `GetPassword` Возвращает список всех паролей
 
-### Код-затычка (можно использовать как шаблон)
+### Шаблон кода
 
 <img width="409" height="321" alt="изображение" src="https://github.com/user-attachments/assets/a4516f61-62d0-47a5-a6a1-8adc98eb7279" />
 
